@@ -1,0 +1,29 @@
+Project Title:
+Data Cleaning and Visualization using Python
+
+Introduction:
+In this project, I worked with a raw dataset and tried to understand how data can be cleaned and turned into useful information. Real-world data is usually messy, so this project helped me learn how to handle missing values, duplicate entries, and incorrect or extreme values.
+
+Tools Used:
+-Python
+-Pandas
+-Matplotlib
+-Seaborn
+
+What I did in this project:
+In this project, I worked with a raw dataset and tried to understand how data can be cleaned and turned into useful information. Real-world data is usually messy, so this project helped me learn how to handle missing values, duplicate entries, and incorrect or extreme values.
+
+Visualization part:
+After cleaning the data, I created some graphs to understand the data better. I used:
+
+* A histogram to see the salary distribution
+* A box plot to detect outliers visually
+* A count plot to see how employees are distributed across departments
+
+These charts helped me understand the data in a simple visual way.
+
+What I learned:
+Through this project, I learned how important data cleaning is before analysis. I also understood how visualizations can help explain data in an easy way. I got basic experience with Pandas, Matplotlib, and Seaborn libraries.
+
+Conclusion:
+This project gave me a good introduction to data analysis. I now understand how raw data can be processed into meaningful insights using Python.
